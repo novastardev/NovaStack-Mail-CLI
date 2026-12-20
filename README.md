@@ -97,3 +97,4 @@ python -m unittest discover -s tests -v
 ```
 
 Set `NOVASTACKMAIL_CONFIG` to override the configuration file location.
+🤭
